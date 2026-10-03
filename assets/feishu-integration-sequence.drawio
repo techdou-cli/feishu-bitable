@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" modified="2026-09-28T03:31:41.517Z" version="30.3.6">
+  <diagram id="page-1" name="Figure">
+    <mxGraphModel dx="1422" dy="762" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="1020" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="__figure_title__" value="官网表单 → 飞书多维表格：完整时序" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;fontSize=22;fontStyle=1;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1420" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="zone0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f4f2;strokeColor=#b8ccc5;fontColor=#1f2937;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="25" width="1330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="zone0title" value="第 0 步 · 一次性配置（今天 openclaw 在飞书后台做的）——只需做一次，之后永久生效" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;fontColor=#5f7a72;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="32" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cfg1" value="① 建「企业自建应用」&#xa;→ 得 APP_ID + APP_SECRET&#xa;（给程序注册一个身份）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0d7a6f;fontColor=#1f2937;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="90" y="68" width="400" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="cfg2" value="② 开通 bitable:app 权限并发布版本&#xa;（能力授权：能使用多维表格功能）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0d7a6f;fontColor=#1f2937;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="510" y="68" width="400" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="cfg3" value="③ 机器人加为表格「可编辑」协作者&#xa;（资源授权：这张表允许它写）&#xa;——有驾照 ≠ 能开任意车" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0d7a6f;fontColor=#1f2937;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="930" y="68" width="430" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="zone1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef6fb;strokeColor=#b8d0e0;fontColor=#1f2937;" vertex="1" parent="1">
+          <mxGeometry x="60" y="295" width="1330" height="490" as="geometry" />
+        </mxCell>
+        <mxCell id="zone1title" value="运行时 · 每次有人提交表单都跑一遍（全自动，无人值守）" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;html=1;fontColor=#4a6a80;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="302" width="700" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="actor1" value="访客浏览器&#xa;（dezedu.cn/contact）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0d7a6f;strokeColor=#0d7a6f;fontColor=#ffffff;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="232" width="190" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="actor2" value="官网服务器&#xa;gpu-box :5300" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0d7a6f;strokeColor=#0d7a6f;fontColor=#ffffff;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="232" width="190" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="actor3" value="飞书开放平台&#xa;open.feishu.cn" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2b6cb0;strokeColor=#2b6cb0;fontColor=#ffffff;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="840" y="232" width="190" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="actor4" value="多维表格&#xa;「合作意向」" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2b6cb0;strokeColor=#2b6cb0;fontColor=#ffffff;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="232" width="190" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="ops" value="运营：在飞书 App 里直接看到新意向，筛选/跟进&#xa;（数据落在人已在用的工具里，不用开发后台）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff8e6;strokeColor=#b98a2f;fontColor=#1f2937;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="930" y="790" width="430" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" value="安全要点：APP_SECRET 只存 gpu-box 服务器的 .env（不进代码、不进 git、浏览器永远见不到）；换来的 access_token 是短期门票，泄露损失可控——这是 OAuth 的通行做法" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fdf2f2;strokeColor=#c76a6a;fontColor=#1f2937;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="90" y="900" width="640" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" value="排错对照：FieldNameNotFound = 表格列名与代码不一致（四列名必须严格相同）；「权限不足」= 机器人没加协作者；token 报失效 = 过 2 小时了，重新换一张" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f2f7fd;strokeColor=#6a8fc7;fontColor=#1f2937;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="760" y="900" width="640" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="lf1" value="" style="endArrow=none;dashed=1;strokeColor=#aaaaaa;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="175" y="278" as="sourcePoint" />
+            <mxPoint x="175" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lf2" value="" style="endArrow=none;dashed=1;strokeColor=#aaaaaa;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="278" as="sourcePoint" />
+            <mxPoint x="555" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lf3" value="" style="endArrow=none;dashed=1;strokeColor=#aaaaaa;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="935" y="278" as="sourcePoint" />
+            <mxPoint x="935" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lf4" value="" style="endArrow=none;dashed=1;strokeColor=#aaaaaa;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1305" y="278" as="sourcePoint" />
+            <mxPoint x="1305" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" value="① POST /api/contact（称呼 / 单位名称 / 合作意向 / 需求说明）" style="strokeWidth=2;strokeColor=#0d7a6f;fontSize=13;labelBackgroundColor=#ffffff;align=left;verticalAlign=bottom;labelPosition=left;verticalLabelPosition=top;endArrow=block;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="175" y="350" as="sourcePoint" />
+            <mxPoint x="555" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" value="② 换门票：POST /auth/v3/tenant_access_token/internal（app_id + app_secret）" style="strokeWidth=2;strokeColor=#0d7a6f;fontSize=13;labelBackgroundColor=#ffffff;align=left;verticalAlign=bottom;labelPosition=left;verticalLabelPosition=top;endArrow=block;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="430" as="sourcePoint" />
+            <mxPoint x="935" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" value="③ 返回 access_token（临时门票，2 小时有效）" style="strokeWidth=2;strokeColor=#b98a2f;fontSize=13;fontColor=#7a5a1a;labelBackgroundColor=#ffffff;align=right;verticalAlign=bottom;labelPosition=right;verticalLabelPosition=top;dashed=1;endArrow=open;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="935" y="490" as="sourcePoint" />
+            <mxPoint x="555" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4" value="④ 写表格：POST /open-apis/bitable/v1/apps/{表格token}/tables/{表id}/records（Bearer 门票 + fields）" style="strokeWidth=2;strokeColor=#0d7a6f;fontSize=13;labelBackgroundColor=#ffffff;align=left;verticalAlign=bottom;labelPosition=left;verticalLabelPosition=top;endArrow=block;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="565" as="sourcePoint" />
+            <mxPoint x="935" y="565" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m5" value="⑤ code:0 写入成功" style="strokeWidth=2;strokeColor=#b98a2f;fontSize=13;fontColor=#7a5a1a;labelBackgroundColor=#ffffff;align=right;verticalAlign=bottom;labelPosition=right;verticalLabelPosition=top;dashed=1;endArrow=open;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="935" y="615" as="sourcePoint" />
+            <mxPoint x="555" y="615" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6" value="⑥ 提交成功 ✓" style="strokeWidth=2;strokeColor=#b98a2f;fontSize=13;fontColor=#7a5a1a;labelBackgroundColor=#ffffff;align=right;verticalAlign=bottom;labelPosition=right;verticalLabelPosition=top;dashed=1;endArrow=open;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="675" as="sourcePoint" />
+            <mxPoint x="175" y="675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m7" value="⑦ 落表（飞书平台内部：多维表格新增一行）" style="strokeWidth=2;strokeColor=#999999;fontSize=12;fontColor=#666666;labelBackgroundColor=#ffffff;align=left;verticalAlign=bottom;labelPosition=left;verticalLabelPosition=top;endArrow=block;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="935" y="730" as="sourcePoint" />
+            <mxPoint x="1305" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
